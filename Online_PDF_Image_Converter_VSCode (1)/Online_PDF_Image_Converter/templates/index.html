@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Convert PDF pages to JPEG or images to PDF.">
+<title>PixelConvert — PDF & Image Converter</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<main class="shell">
+<header><a class="brand" href="/"><span class="logo">P<span>✦</span></span>pixel<span class="muted">convert</span></a><span class="pill"><i></i> Free converter</span></header>
+<section class="hero"><div class="eyebrow">✦ &nbsp; SIMPLE. FAST. PRIVATE.</div><h1>Make files work<br><em>for you.</em></h1><p>Convert documents and images in a few clicks.<br class="desktop"> Clean, easy, right from this page.</p></section>
+<section class="card">
+<div class="cardhead"><div><small>CONVERSION TOOL</small><h2>What would you like to convert?</h2></div><span class="privacy">✦ Files processed by this server</span></div>
+<div class="tabs"><button id="pdfMode" class="tab active" aria-selected="true">▣ PDF <b>→</b> JPEG</button><button id="imageMode" class="tab" aria-selected="false">▧ Images <b>→</b> PDF</button></div>
+<div class="drop" id="drop" tabindex="0"><div class="upload">↑</div><h3 id="dropTitle">Drop your PDF here</h3><p>or <button id="browse" class="link" type="button">browse files</button> from your computer</p><small id="hint">PDF files · Up to 100 MB</small><input id="fileInput" type="file" hidden accept=".pdf"></div>
+<div id="selection" class="selection" hidden><div class="selecthead"><span id="count"></span><button id="remove" type="button">Remove</button></div><div id="fileNames"></div></div>
+<div class="actions"><div class="output"><span class="outicon">↘</span><div><strong>Output format</strong><small id="outdesc">JPEG pages bundled in a ZIP</small></div></div><button id="convert" disabled>Convert files <b>→</b></button></div>
+<div id="progress" hidden><div class="progresslabel"><span id="progressText">Working…</span><span class="spinner"></span></div><div class="track"><div></div></div></div><div id="message" role="status"></div>
+</section>
+<section class="features"><div>✧ <strong>Easy to use</strong><small>Upload and convert</small></div><div>◇ <strong>Quality output</strong><small>Clear, readable results</small></div><div>⌁ <strong>Browser access</strong><small>No app installation</small></div></section>
+<footer><span>© 2026 PixelConvert</span><span>Made for simpler file workflows</span></footer>
+</main><script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
